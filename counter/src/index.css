@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #b49480;
+  font-family: monospace;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+}
+
+/* TITLES */
+.title {
+  font-family: "Press Start 2P", cursive;
+  font-size: 50px;
+  color: #4c3b33;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px #d8c7bb;
+  margin-bottom: 20px;
+}
+
+.message-title {
+  margin-top: 70px;
+}
+
+/* COUNTER BOX */
+.counter-box {
+  width: 620px;
+  background: #bcc193;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* DISPLAY */
+.display-section {
+  height: 140px;
+  border-bottom: 4px solid #65644f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.display-circle {
+  width: 110px;
+  height: 85px;
+  background: #d9d9d9;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.count {
+  font-size: 70px;
+  color: #5b5a47;
+  font-family: serif;
+}
+
+/* BUTTONS */
+.button-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 80px;
+}
+
+.btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn:hover {
+  background: #b0b68b;
+}
+
+.left-btn {
+  border-right: 4px solid #65644f;
+}
+
+.circle-btn {
+  width: 42px;
+  height: 42px;
+  background: #dedede;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  font-weight: bold;
+  color: #65644f;
+}
+
+/* RESET */
+.reset-btn {
+  margin-top: 20px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #5d4b42;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reset-btn:hover {
+  transform: scale(1.05);
+}
+
+/* GOAL TEXT */
+.goal-text {
+  margin-top: 15px;
+  color: #fff7e8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* MESSAGE BOX */
+.message-box {
+  width: 620px;
+  background: #bcc193;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.input-box {
+  width: 100%;
+  height: 35px;
+  background: #eadfc5;
+  border: none;
+  outline: none;
+  padding: 10px;
+  color: #8f8875;
+  margin-bottom: 12px;
+  font-size: 22px;
+
+}
+
+.message-display {
+  width: 100%;
+  height: 120px;
+  background: #eadfc5;
+  padding: 10px;
+  color: #050505;
+  font-size: 22px;
+
+}
